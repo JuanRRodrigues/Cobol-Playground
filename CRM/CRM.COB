@@ -13,6 +13,7 @@
 
        PROCEDURE DIVISION.
 
+              PERFORM UNTIL WRK-OPCAO EQUAL 9
               DISPLAY TELA
               DISPLAY "--- SISTEMA CRM  "      LINE 01 COLUMN 01
               DISPLAY "1-CADASTRO       "      LINE 06 COLUMN 01
